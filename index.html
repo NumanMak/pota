@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Full Court</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23f58426' d='M5 1h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1V5h1V3h1V2h2z'/><path fill='%231a0d08' d='M7 1h2v14H7zM1 7h14v2H1z'/></svg>">
+<meta property="og:title" content="FULL COURT · Pixel NBA trivia">
+<meta property="og:description" content="7 questions, 24 seconds each. Every make moves you further from the rim.">
+<meta name="description" content="Full Court is a pixel-art NBA trivia game. Type any answer that fits, score more for rare ones, and step back after every make: from a layup to a full-court heave.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+
+<main id="home" class="scr"><div class="wrap">
+  <header><h1 class="logo">Full Court</h1><p class="tag" data-t>NBA trivia, from the rim to the far baseline.</p><div class="langs" id="lang" role="radiogroup" aria-label="Language"></div></header>
+
+  <section class="panel player">
+    <h2 data-t>Pick your player</h2>
+    <div class="stage"><canvas id="hero" width="110" height="96" aria-hidden="true"></canvas><p id="heroName"></p></div>
+    <div class="looks" id="looks" role="radiogroup" aria-label="Player"></div>
+    <div class="kits" id="kits" role="radiogroup" aria-label="Jersey"></div>
+  </section>
+
+  <section class="panel setup">
+    <h2 data-t>Game</h2>
+    <div class="opts three" id="modes" role="radiogroup" aria-label="Game"></div>
+    <h2 data-t>Level</h2>
+    <div class="opts two" id="levels" role="radiogroup" aria-label="Level"></div>
+    <h2 data-t>Topic</h2>
+    <div class="opts topics" id="topics" role="radiogroup" aria-label="Topic"></div>
+    <p class="fine" id="note"></p>
+  </section>
+
+  <div class="go"><button class="btn main" id="play"></button></div>
+
+  <section class="panel stats" id="stats" aria-label="Your record"></section>
+  <section class="panel how"><h2 data-t>How it works</h2><ul>
+    <li data-t>Type any answer that fits. You get 24 seconds, and wrong guesses cost nothing.</li>
+    <li data-t>The rarer your answer, the more points it earns.</li>
+    <li data-t>Every make moves you back one spot. An answer worth 70 or more moves you back two.</li>
+    <li data-t>Longer shots multiply your points: a layup is x1, a full-court heave is x3.</li></ul>
+    <p class="fine" data-t>Facts and popularity come from Wikipedia (December 2026). A fan-made game, not affiliated with the NBA, its teams or its players.</p></section>
+</div></main>
+
+<section id="game" class="scr" hidden>
+  <div class="top"><span class="logo">Full Court</span><button class="btn" id="snd"></button><button class="btn" id="quit"></button></div>
+  <div class="hud"><div><small data-t>Made</small><b id="made">0</b></div><div class="clock"><b id="clock">24</b><small id="pn"></small></div><div><small data-t>Score</small><b id="score">0</b></div></div>
+  <div class="spots" id="spots" role="img"></div>
+  <div class="panel" id="ask">
+    <h2 id="q"></h2><p id="sub"></p>
+    <form id="f"><input id="ans" aria-label="Your answer" placeholder="type an answer" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="40"><button class="btn main" data-t>Shoot</button></form>
+    <div class="under"><p id="msg" role="status"></p><button class="btn" id="skip" data-t>Pass</button></div>
+  </div>
+  <div id="res" hidden><div id="rt" role="status"></div><div id="rp"></div><div class="low"><p id="ra"></p><p id="rd"></p><button class="btn main" id="next"></button></div></div>
+</section>
+
+<section id="end" class="scr" hidden><div class="ew">
+  <div class="big"><p class="tag" id="et"></p><div id="total"></div><h2 id="verdict"></h2><p id="vt"></p></div>
+  <div class="panel"><div class="cols" id="cols"></div></div>
+  <div class="acts"><button class="btn main" id="again">Play again</button><button class="btn" id="share">Copy result</button><button class="btn" id="menu" data-t>Change setup</button></div>
+  <div class="panel"><h2 data-t>Shot by shot</h2><div id="log"></div></div>
+</div></section>
+<div id="crt"></div>
+
+<script src="questions.js"></script>
+<script src="tr.js"></script>
+<script src="match.js"></script>
+<script src="court.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
