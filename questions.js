@@ -1,4 +1,4 @@
-/* FULL COURT questions, generated from Wikipedia (December 2026) by tools/build.js.
+/* POTA questions, generated from Wikipedia (December 2026) by tools/build.js.
    id: stable key, c: topic, m: r rookie / a all-star, t:'team' when answers are not people.
    a: [answer, points 1-100 (rarer is higher), ...other accepted spellings]. Check with: node check.js */
 const Q=[

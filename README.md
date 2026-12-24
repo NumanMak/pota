@@ -1,4 +1,4 @@
-# Full Court
+# Pota
 
 Pixel-art NBA trivia in English and Turkish (TR / EN on the home screen). Open `index.html` to play; there is nothing to install.
 

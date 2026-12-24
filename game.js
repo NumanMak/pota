@@ -180,7 +180,7 @@ $('quit').onclick=()=>{if(M.mode==='endless')return M.log.length?finish():home()
   if(sure){clearTimeout(sure);sure=0;return home()}
   $('quit').textContent=L('Sure?');sure=setTimeout(()=>{sure=0;$('quit').textContent=L('Quit')},3000)};
 function sndT(){$('snd').textContent=L(S.mute?'Sound off':'Sound on')}$('snd').onclick=()=>{S.mute=!S.mute;save();sndT();au();beep(660)};
-$('share').onclick=async()=>{const x=`FULL COURT ${M.mode==='daily'?M.lbl:L(M.mode==='quick'?'Quick game':'Endless')} · ${total()} ${tk('pts','puan')}\n${M.log.map(l=>T[tier(l.p)].e).join('')}\n${$('verdict').textContent}${location.protocol==='https:'?'\n'+location.origin+location.pathname:''}`;
+$('share').onclick=async()=>{const x=`POTA ${M.mode==='daily'?M.lbl:L(M.mode==='quick'?'Quick game':'Endless')} · ${total()} ${tk('pts','puan')}\n${M.log.map(l=>T[tier(l.p)].e).join('')}\n${$('verdict').textContent}${location.protocol==='https:'?'\n'+location.origin+location.pathname:''}`;
   try{await navigator.clipboard.writeText(x);$('share').textContent=L('Copied')}catch{$('share').textContent=L('Copy failed')}};
 // skip the animation with Enter or a tap
 const skipAnim=()=>{if(phase==='shot'&&shot.t>.25)shot.t=Math.max(shot.t,endAt(shot))};

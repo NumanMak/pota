@@ -1,7 +1,7 @@
 // Turkish texts. TR maps the English text to the Turkish one; trQ translates a question. check.js fails when a question has no translation.
 const TR={
 // home
-'NBA trivia, from the rim to the far baseline.':'Pota altından tam sahaya NBA bilgi yarışması.','Pick your player':'Oyuncunu seç',Game:'Oyun',Level:'Seviye',Topic:'Konu',Player:'Oyuncu',Jersey:'Forma',Language:'Dil','Your record':'İstatistiklerin','Your answer':'Cevabın',
+'NBA trivia, from the rim to the far baseline.':'Turnikeden tam sahaya NBA bilgi yarışması.','Pick your player':'Oyuncunu seç',Game:'Oyun',Level:'Seviye',Topic:'Konu',Player:'Oyuncu',Jersey:'Forma',Language:'Dil','Your record':'İstatistiklerin','Your answer':'Cevabın',
 'How it works':'Nasıl oynanır','Type any answer that fits. You get 24 seconds, and wrong guesses cost nothing.':'Uyan herhangi bir cevabı yaz. 24 saniyen var, yanlış tahminin cezası yok.','The rarer your answer, the more points it earns.':'Cevabın ne kadar nadirse o kadar çok puan alırsın.','Every make moves you back one spot. An answer worth 70 or more moves you back two.':'Her isabette bir adım geri gidersin. 70 ve üstü puanlık cevap iki adım geri götürür.','Longer shots multiply your points: a layup is x1, a full-court heave is x3.':'Uzak atış puanını katlar: turnike x1, tam saha x3.',
 'Facts and popularity come from Wikipedia (December 2026). A fan-made game, not affiliated with the NBA, its teams or its players.':"Bilgiler ve popülerlik Wikipedia'dan (Aralık 2026). Hayran yapımı bir oyundur; NBA, takımları veya oyuncularıyla bağlantısı yoktur.",
 "Today's game":'Günün maçı','Same 7 for everyone':'Herkese aynı 7 soru','Quick game':'Hızlı maç','7 random shots':'Rastgele 7 şut',Endless:'Sınırsız','Shoot until you quit':'Bırakana kadar şut at',

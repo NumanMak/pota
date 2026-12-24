@@ -27,7 +27,7 @@ const SH=['#7a2233','#2a4a7c','#8a641f','#2f6b46','#533e78','#9a9daa','#252c40',
 let ads=null;
 function makeAds(){const c=document.createElement('canvas');c.width=288;c.height=14;const x=c.getContext('2d',{willReadFrequently:true});
   ['#8f1d2c','#123a6b','#b86a12','#1c1a24'].forEach((f,i)=>{x.fillStyle=f;x.fillRect(i*72,0,72,14)});x.fillStyle='#fff';x.font='13px "Jersey 10",monospace';x.textAlign='center';x.textBaseline='middle';
-  ['FULL COURT','DEFENSE!','AND ONE!','MAKE SOME NOISE'].forEach((t,i)=>x.fillText(t,i*72+36,7,68));
+  ['POTA','DEFENSE!','AND ONE!','MAKE SOME NOISE'].forEach((t,i)=>x.fillText(t,i*72+36,7,68));
   ads=new Uint32Array(x.getImageData(0,0,288,14).data.buffer)}
 function paint(fr,kit,t){
   if(!ads)makeAds();const main=hex(kit[1]),trim=hex(kit[2]),scroll=calm?0:t*3;
